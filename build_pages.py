@@ -44,6 +44,8 @@ def ld_blocks(types_json):
                      for j in types_json)
 
 def page(fname, title, desc, body, ld, utility=False):
+    if isinstance(ld, list):
+        ld = ld_blocks(ld)
     path = f"{ORIGIN}/{'' if fname=='index.html' else fname[:-5]}"
     og = "" if utility else f"""  <meta property="og:title" content="{title}">
   <meta property="og:description" content="{desc}">

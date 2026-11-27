@@ -1,0 +1,92 @@
+[
+ {
+  "file": "contact_desktop.png",
+  "verdict": "clean",
+  "text": "VERDICT: CLEAN"
+ },
+ {
+  "file": "contact_mobile.png",
+  "verdict": "defects",
+  "text": "Map Section: The embedded map is cut off on the right side, showing a partial view and a scrollbar that is not fully visible.\nContact Form Section: The right edge of the input fields (NAME, PHONE, EMAIL, MESSAGE) and the \"SEND MESSAGE\" button are slightly cut off, indicating an overflow or insufficient width.\nVERDICT: DEFECTS"
+ },
+ {
+  "file": "index_desktop.png",
+  "verdict": "defects",
+  "text": "Header: The logo \"MAIN STREET FOOD\" is slightly misaligned to the left compared to the main content area below it.\nMain Hero Section: The text \"NOW OPEN \u2022 SOFT-OPENED NOV 21, 2026 \u2022 DOWNTOWN NEW PORT RICHEY\" is slightly misaligned to the left compared to the main content area below it.\nMain Hero Section: The text \"GOOD FOOD. LATE NIGHTS. MAIN STREET.\" is slightly misaligned to the left compared to the main content area below it.\nMain Hero Section: The paragraph text \"Late-night street tacos, six-flavor wings, ballpark dogs and boiled peanuts \u2014 served out of the 1926 corner building on Main Street where downtown used to go quiet.\" is slightly misaligned to the left compared to the main content area below it.\nMain Hero Section: The \"SEE THE MENU\" and \"HOURS & DIRECTIONS\" buttons are slightly misaligned to the left compared to the main content area below it.\nOpening Hours & Location Section: The two columns (\"OPEN LATE, THURSDAY\u2014SATURDAY\" and \"5743 Main Street\") are not perfectly aligned at the top. The left column's top border is slightly higher than the right column's top border.\nFresh Off The Opening Menu: The title \"FRESH OFF THE OPENING MENU\" is slightly misaligned to the left compared to the content boxes below it.\nFresh Off The Opening Menu: The text \"Prices from the menu Main Street Food posted at its soft opening on Nov 21, 2026.\" is slightly misaligned to the left compared to the content boxes above it.\nThe Late-Night Gap, Filled: The title \"THE LATE-NIGHT GAP, FILLED\" is slightly misaligned to the left compared to the paragraph text below it.\nThe Late-Night Gap, Filled: The paragraph text \"Jason Bryant \u2014 a St. Petersburg native who previously owned The Catalyst on the Deuces and the Manhattan Casino \u2014 moved his family to New Port Richey, went looking for something to eat late, and found downtown shut. So he built the place he was looking for.\" is slightly misaligned to the left compared to the quote box below it.\nThe Late-Night Gap, Filled: The quote box is slightly misaligned to the left compared to the \"READ OUR STORY\" button below it.\nHungry Tonight?: The title \"HUNGRY TONIGHT?\" is slightly misaligned to the left compared to the paragraph text below it.\nHungry Tonight?: The paragraph text \"Walk-up at 5743 Main Street, or send us a note:\" is slightly misaligned to the left compared to the buttons below it.\nFooter: The \"MAIN STREET FOOD\" logo in the footer is slightly misaligned to the left compared to the address and contact information below it.\nFooter: The address and contact information in the footer is slightly misaligned to the left compared to the copyright text below it.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "file": "index_mobile.png",
+  "verdict": "defects",
+  "text": "Here's a list of visual and layout defects found in the screenshot:\n\n**Header/Navigation:**\n*   The hamburger menu icon (top left) is clipped on the left side.\n\n**Main Content Area (Description of Food):**\n*   The text \"GOOD FOOD. LATE NIGHTS. MAIN STREET.\" is slightly misaligned to the left compared to the \"MAIN STREET FOOD\" heading above it and the paragraph below it.\n\n**Hours & Directions Section (Card 1):**\n*   The text \"Right now: Thu\u2013Sat \u00b7 6 pm\u20132 am\" has inconsistent spacing between \"Thu\u2013Sat\" and \"\u00b7\", and between \"\u00b7\" and \"6 pm\u20132 am\". The \"\u00b7\" appears too close to \"Thu\u2013Sat\".\n\n**Hours & Directions Section (Card 2):**\n*   The text \"The 1926 corner building at the Chasco Inn block \u2014 the old Gone Juicing Cafe unit, now with a griddle where the smoothie blenders were.\" has an uneven bottom margin compared to the \"GET DIRECTIONS\" button below it. The button appears too close to the text.\n\n**Fresh Off The Opening Menu Section (Street Tacos):**\n*   The dotted line between \"Street Tacos\" and \"2 for $8.99 \u00b7 3 for $11.99\" is not consistently aligned vertically with the text. It appears slightly lower than the text baseline.\n\n**Fresh Off The Opening Menu Section (Wings):**\n*   The dotted line between \"Wings \u00b7 5 / 10 / 15 piece\" and \"6 flavors\" is not consistently aligned vertically with the text. It appears slightly lower than the text baseline.\n\n**Fresh Off The Opening Menu Section (Nachos):**\n*   The dotted line between \"Nachos\" and \"$9.99\" is not consistently aligned vertically with the text. It appears slightly lower than the text baseline.\n\n**Fresh Off The Opening Menu Section (Ballpark Hot Dog):**\n*   The dotted line between \"Ballpark Hot Dog\" and \"Ask at the grill\" is not consistently aligned vertically with the text. It appears slightly lower than the text baseline.\n\n**Fresh Off The Opening Menu Section (Boiled Peanuts \u00b7 Street Corn \u00b7 Street Popcorn):**\n*   The dotted line between \"Street Popcorn\" and \"Snack side\" is not consistently aligned vertically with the text. It appears slightly lower than the text baseline.\n\n**Fresh Off The Opening Menu Section (Honey Bun \u00b7 Brownie):**\n*   The dotted line between \"Honey Bun \u00b7 Brownie\" and \"$3.49\" is not consistently aligned vertically with the text. It appears slightly lower than the text baseline.\n\n**The Late-Night Gap, Filled Section (Quote):**\n*   The red vertical line to the left of the quote is not perfectly aligned with the left edge of the quote text. It extends slightly above and below the text block, and its horizontal position is slightly off.\n\n**Footer:**\n*   The copyright text \"\u00a9 2026 Main Street Food \u00b7 Est. 2026\" has inconsistent spacing around the \"\u00b7\" between \"Main Street Food\" and \"Est. 2026\".\n\nVERDICT: DEFECTS"
+ },
+ {
+  "file": "menu_desktop.png",
+  "verdict": "clean",
+  "text": "VERDICT: CLEAN"
+ },
+ {
+  "file": "menu_mobile.png",
+  "verdict": "clean",
+  "text": "VERDICT: CLEAN"
+ },
+ {
+  "file": "notfound_desktop.png",
+  "verdict": "clean",
+  "text": "VERDICT: CLEAN"
+ },
+ {
+  "file": "notfound_mobile.png",
+  "verdict": "defects",
+  "text": "HEADER: The top-left bracket character `[` is a stray character and should not be there.\nFOOTER: The word \"Facebook\" is clipped on the right side.\nVERDICT: DEFECTS"
+ },
+ {
+  "file": "our-story_desktop.png",
+  "verdict": "clean",
+  "text": "VERDICT: CLEAN"
+ },
+ {
+  "file": "our-story_mobile.png",
+  "verdict": "clean",
+  "text": "VERDICT: CLEAN"
+ },
+ {
+  "file": "privacy_desktop.png",
+  "verdict": "clean",
+  "text": "VERDICT: CLEAN"
+ },
+ {
+  "file": "privacy_mobile.png",
+  "verdict": "clean",
+  "text": "VERDICT: CLEAN"
+ },
+ {
+  "file": "street-tacos-new-port-richey-fl_desktop.png",
+  "verdict": "clean",
+  "text": "VERDICT: CLEAN"
+ },
+ {
+  "file": "street-tacos-new-port-richey-fl_mobile.png",
+  "verdict": "defects",
+  "text": "Here's a list of visual and layout defects found in the screenshot:\n\n**Header Navigation:**\n*   **\"HOURS & DIRECTIONS\" button:** The text \"HOURS & DIRECTIONS\" is slightly clipped on the right side within its button border.\n\n**Main Content - \"HOW TO ORDER\" section:**\n*   **\"HOURS & DIRECTIONS\" button:** The text \"HOURS & DIRECTIONS\" is slightly clipped on the right side within its button border.\n\n**Footer:**\n*   **\"GOOD FOOD. LATE NIGHTS. MAIN STREET.\" text:** The text \"MAIN STREET.\" is on a new line, creating an uneven visual break from the previous line \"GOOD FOOD. LATE NIGHTS.\"\n*   **\"Instagram @mainstreetfoodnpr \u00b7 Facebook\" text:** The \"Facebook\" link is partially clipped on the right side.\n\nVERDICT: DEFECTS"
+ },
+ {
+  "file": "thanks_desktop.png",
+  "verdict": "clean",
+  "text": "VERDICT: CLEAN"
+ },
+ {
+  "file": "thanks_mobile.png",
+  "verdict": "defects",
+  "text": "Header: The square bracket character `[ ]` is visible at the top left, which appears to be a placeholder or an unrendered icon.\nFooter: The text \"Instagram @mainstreetfoodnpr \u00b7 Facebook\" has inconsistent spacing between \"Instagram @mainstreetfoodnpr\" and \"Facebook\". The dot separator is too close to \"Instagram @mainstreetfoodnpr\" and too far from \"Facebook\".\n\nVERDICT: DEFECTS"
+ },
+ {
+  "file": "wings-hot-dogs-new-port-richey-fl_desktop.png",
+  "verdict": "clean",
+  "text": "VERDICT: CLEAN"
+ },
+ {
+  "file": "wings-hot-dogs-new-port-richey-fl_mobile.png",
+  "verdict": "defects",
+  "text": "HEADER: The \"MAIN STREET FOOD\" logo text is slightly cut off on the right side.\nMAIN CONTENT: The heading \"WINGS, HOT DOGS & BOILED PEANUTS\" is cut off on the right side.\nMAIN CONTENT: The \"HOURS & DIRECTIONS\" button is cut off on the right side.\nFOOTER: The \"Facebook\" link is cut off on the right side.\nVERDICT: DEFECTS"
+ }
+]

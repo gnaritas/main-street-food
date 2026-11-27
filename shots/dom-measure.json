@@ -1,0 +1,582 @@
+{
+ "desktop": {
+  "/": {
+   "vw": 1280,
+   "wordmark": {
+    "l": 140,
+    "r": 325,
+    "w": 185,
+    "sw": 185,
+    "cw": 185
+   },
+   "navcta": {
+    "overflowRight": -140,
+    "textOverflow": false
+   },
+   "navlinks": {
+    "overflowRight": -140,
+    "textOverflow": false
+   },
+   "h1": {
+    "l": 140,
+    "r": 1140
+   },
+   "h1clip": false,
+   "bleed": [
+    {
+     "tag": "A",
+     "cls": "skip",
+     "l": -9999,
+     "r": -9853
+    }
+   ],
+   "overflow_hidden": []
+  },
+  "/menu": {
+   "vw": 1280,
+   "wordmark": {
+    "l": 140,
+    "r": 325,
+    "w": 185,
+    "sw": 185,
+    "cw": 185
+   },
+   "navcta": {
+    "overflowRight": -140,
+    "textOverflow": false
+   },
+   "navlinks": {
+    "overflowRight": -140,
+    "textOverflow": false
+   },
+   "h1": {
+    "l": 140,
+    "r": 1140
+   },
+   "h1clip": false,
+   "bleed": [
+    {
+     "tag": "A",
+     "cls": "skip",
+     "l": -9999,
+     "r": -9853
+    }
+   ],
+   "overflow_hidden": []
+  },
+  "/street-tacos-new-port-richey-fl": {
+   "vw": 1280,
+   "wordmark": {
+    "l": 140,
+    "r": 325,
+    "w": 185,
+    "sw": 185,
+    "cw": 185
+   },
+   "navcta": {
+    "overflowRight": -140,
+    "textOverflow": false
+   },
+   "navlinks": {
+    "overflowRight": -140,
+    "textOverflow": false
+   },
+   "h1": {
+    "l": 140,
+    "r": 1140
+   },
+   "h1clip": false,
+   "bleed": [
+    {
+     "tag": "A",
+     "cls": "skip",
+     "l": -9999,
+     "r": -9853
+    }
+   ],
+   "overflow_hidden": []
+  },
+  "/wings-hot-dogs-new-port-richey-fl": {
+   "vw": 1280,
+   "wordmark": {
+    "l": 140,
+    "r": 325,
+    "w": 185,
+    "sw": 185,
+    "cw": 185
+   },
+   "navcta": {
+    "overflowRight": -140,
+    "textOverflow": false
+   },
+   "navlinks": {
+    "overflowRight": -140,
+    "textOverflow": false
+   },
+   "h1": {
+    "l": 140,
+    "r": 1140
+   },
+   "h1clip": false,
+   "bleed": [
+    {
+     "tag": "A",
+     "cls": "skip",
+     "l": -9999,
+     "r": -9853
+    }
+   ],
+   "overflow_hidden": []
+  },
+  "/contact": {
+   "vw": 1280,
+   "wordmark": {
+    "l": 140,
+    "r": 325,
+    "w": 185,
+    "sw": 185,
+    "cw": 185
+   },
+   "navcta": {
+    "overflowRight": -140,
+    "textOverflow": false
+   },
+   "navlinks": {
+    "overflowRight": -140,
+    "textOverflow": false
+   },
+   "h1": {
+    "l": 140,
+    "r": 1140
+   },
+   "h1clip": false,
+   "bleed": [
+    {
+     "tag": "A",
+     "cls": "skip",
+     "l": -9999,
+     "r": -9853
+    }
+   ],
+   "overflow_hidden": []
+  },
+  "/404": {
+   "vw": 1280,
+   "wordmark": {
+    "l": 140,
+    "r": 325,
+    "w": 185,
+    "sw": 185,
+    "cw": 185
+   },
+   "navcta": {
+    "overflowRight": -140,
+    "textOverflow": false
+   },
+   "navlinks": {
+    "overflowRight": -140,
+    "textOverflow": false
+   },
+   "h1": {
+    "l": 140,
+    "r": 1140
+   },
+   "h1clip": false,
+   "bleed": [
+    {
+     "tag": "A",
+     "cls": "skip",
+     "l": -9999,
+     "r": -9853
+    }
+   ],
+   "overflow_hidden": []
+  },
+  "/thanks": {
+   "vw": 1280,
+   "wordmark": {
+    "l": 140,
+    "r": 325,
+    "w": 185,
+    "sw": 185,
+    "cw": 185
+   },
+   "navcta": {
+    "overflowRight": -140,
+    "textOverflow": false
+   },
+   "navlinks": {
+    "overflowRight": -140,
+    "textOverflow": false
+   },
+   "h1": {
+    "l": 140,
+    "r": 1140
+   },
+   "h1clip": false,
+   "bleed": [
+    {
+     "tag": "A",
+     "cls": "skip",
+     "l": -9999,
+     "r": -9853
+    }
+   ],
+   "overflow_hidden": []
+  },
+  "/our-story": {
+   "vw": 1280,
+   "wordmark": {
+    "l": 140,
+    "r": 325,
+    "w": 185,
+    "sw": 185,
+    "cw": 185
+   },
+   "navcta": {
+    "overflowRight": -140,
+    "textOverflow": false
+   },
+   "navlinks": {
+    "overflowRight": -140,
+    "textOverflow": false
+   },
+   "h1": {
+    "l": 140,
+    "r": 1140
+   },
+   "h1clip": false,
+   "bleed": [
+    {
+     "tag": "A",
+     "cls": "skip",
+     "l": -9999,
+     "r": -9853
+    }
+   ],
+   "overflow_hidden": []
+  },
+  "/privacy": {
+   "vw": 1280,
+   "wordmark": {
+    "l": 140,
+    "r": 325,
+    "w": 185,
+    "sw": 185,
+    "cw": 185
+   },
+   "navcta": {
+    "overflowRight": -140,
+    "textOverflow": false
+   },
+   "navlinks": {
+    "overflowRight": -140,
+    "textOverflow": false
+   },
+   "h1": {
+    "l": 140,
+    "r": 1140
+   },
+   "h1clip": false,
+   "bleed": [
+    {
+     "tag": "A",
+     "cls": "skip",
+     "l": -9999,
+     "r": -9853
+    }
+   ],
+   "overflow_hidden": []
+  }
+ },
+ "mobile": {
+  "/": {
+   "vw": 390,
+   "wordmark": {
+    "l": 18,
+    "r": 203,
+    "w": 185,
+    "sw": 185,
+    "cw": 185
+   },
+   "navcta": {
+    "overflowRight": -199,
+    "textOverflow": false
+   },
+   "navlinks": {
+    "overflowRight": -18,
+    "textOverflow": false
+   },
+   "h1": {
+    "l": 18,
+    "r": 372
+   },
+   "h1clip": false,
+   "bleed": [
+    {
+     "tag": "A",
+     "cls": "skip",
+     "l": -9999,
+     "r": -9853
+    }
+   ],
+   "overflow_hidden": []
+  },
+  "/menu": {
+   "vw": 390,
+   "wordmark": {
+    "l": 18,
+    "r": 203,
+    "w": 185,
+    "sw": 185,
+    "cw": 185
+   },
+   "navcta": {
+    "overflowRight": -199,
+    "textOverflow": false
+   },
+   "navlinks": {
+    "overflowRight": -18,
+    "textOverflow": false
+   },
+   "h1": {
+    "l": 18,
+    "r": 372
+   },
+   "h1clip": false,
+   "bleed": [
+    {
+     "tag": "A",
+     "cls": "skip",
+     "l": -9999,
+     "r": -9853
+    }
+   ],
+   "overflow_hidden": []
+  },
+  "/street-tacos-new-port-richey-fl": {
+   "vw": 390,
+   "wordmark": {
+    "l": 18,
+    "r": 203,
+    "w": 185,
+    "sw": 185,
+    "cw": 185
+   },
+   "navcta": {
+    "overflowRight": -199,
+    "textOverflow": false
+   },
+   "navlinks": {
+    "overflowRight": -18,
+    "textOverflow": false
+   },
+   "h1": {
+    "l": 18,
+    "r": 372
+   },
+   "h1clip": false,
+   "bleed": [
+    {
+     "tag": "A",
+     "cls": "skip",
+     "l": -9999,
+     "r": -9853
+    }
+   ],
+   "overflow_hidden": []
+  },
+  "/wings-hot-dogs-new-port-richey-fl": {
+   "vw": 390,
+   "wordmark": {
+    "l": 18,
+    "r": 203,
+    "w": 185,
+    "sw": 185,
+    "cw": 185
+   },
+   "navcta": {
+    "overflowRight": -199,
+    "textOverflow": false
+   },
+   "navlinks": {
+    "overflowRight": -18,
+    "textOverflow": false
+   },
+   "h1": {
+    "l": 18,
+    "r": 372
+   },
+   "h1clip": false,
+   "bleed": [
+    {
+     "tag": "A",
+     "cls": "skip",
+     "l": -9999,
+     "r": -9853
+    }
+   ],
+   "overflow_hidden": []
+  },
+  "/contact": {
+   "vw": 390,
+   "wordmark": {
+    "l": 18,
+    "r": 203,
+    "w": 185,
+    "sw": 185,
+    "cw": 185
+   },
+   "navcta": {
+    "overflowRight": -199,
+    "textOverflow": false
+   },
+   "navlinks": {
+    "overflowRight": -18,
+    "textOverflow": false
+   },
+   "h1": {
+    "l": 18,
+    "r": 372
+   },
+   "h1clip": false,
+   "bleed": [
+    {
+     "tag": "A",
+     "cls": "skip",
+     "l": -9999,
+     "r": -9853
+    }
+   ],
+   "overflow_hidden": []
+  },
+  "/404": {
+   "vw": 390,
+   "wordmark": {
+    "l": 18,
+    "r": 203,
+    "w": 185,
+    "sw": 185,
+    "cw": 185
+   },
+   "navcta": {
+    "overflowRight": -199,
+    "textOverflow": false
+   },
+   "navlinks": {
+    "overflowRight": -18,
+    "textOverflow": false
+   },
+   "h1": {
+    "l": 18,
+    "r": 372
+   },
+   "h1clip": false,
+   "bleed": [
+    {
+     "tag": "A",
+     "cls": "skip",
+     "l": -9999,
+     "r": -9853
+    }
+   ],
+   "overflow_hidden": []
+  },
+  "/thanks": {
+   "vw": 390,
+   "wordmark": {
+    "l": 18,
+    "r": 203,
+    "w": 185,
+    "sw": 185,
+    "cw": 185
+   },
+   "navcta": {
+    "overflowRight": -199,
+    "textOverflow": false
+   },
+   "navlinks": {
+    "overflowRight": -18,
+    "textOverflow": false
+   },
+   "h1": {
+    "l": 18,
+    "r": 372
+   },
+   "h1clip": false,
+   "bleed": [
+    {
+     "tag": "A",
+     "cls": "skip",
+     "l": -9999,
+     "r": -9853
+    }
+   ],
+   "overflow_hidden": []
+  },
+  "/our-story": {
+   "vw": 390,
+   "wordmark": {
+    "l": 18,
+    "r": 203,
+    "w": 185,
+    "sw": 185,
+    "cw": 185
+   },
+   "navcta": {
+    "overflowRight": -199,
+    "textOverflow": false
+   },
+   "navlinks": {
+    "overflowRight": -18,
+    "textOverflow": false
+   },
+   "h1": {
+    "l": 18,
+    "r": 372
+   },
+   "h1clip": false,
+   "bleed": [
+    {
+     "tag": "A",
+     "cls": "skip",
+     "l": -9999,
+     "r": -9853
+    }
+   ],
+   "overflow_hidden": []
+  },
+  "/privacy": {
+   "vw": 390,
+   "wordmark": {
+    "l": 18,
+    "r": 203,
+    "w": 185,
+    "sw": 185,
+    "cw": 185
+   },
+   "navcta": {
+    "overflowRight": -199,
+    "textOverflow": false
+   },
+   "navlinks": {
+    "overflowRight": -18,
+    "textOverflow": false
+   },
+   "h1": {
+    "l": 18,
+    "r": 372
+   },
+   "h1clip": false,
+   "bleed": [
+    {
+     "tag": "A",
+     "cls": "skip",
+     "l": -9999,
+     "r": -9853
+    }
+   ],
+   "overflow_hidden": []
+  }
+ }
+}
