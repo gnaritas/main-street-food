@@ -30,14 +30,14 @@ FOOTER = f"""<footer>
   </div>
 </footer>"""
 
-NAV = """<nav class="topnav">
+NAV = """<header class="topnav"><nav>
   <a class="wordmark" href="/">Main&nbsp;Street&nbsp;Food</a>
   <div class="navlinks">
     <a href="/menu">Menu</a>
     <a href="/our-story">Our Story</a>
     <a href="/contact" class="navcta">Hours &amp; Directions</a>
   </div>
-</nav>"""
+</nav></header>"""
 
 def ld_blocks(types_json):
     return "\n".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>'

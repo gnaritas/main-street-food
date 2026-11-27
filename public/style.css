@@ -28,10 +28,10 @@ strong{color:#fff}
 .skip:focus{left:1rem; top:1rem}
 
 .topnav{
-  display:flex; flex-wrap:wrap; align-items:baseline; gap:.6rem 1.6rem;
   max-width:1080px; margin:0 auto; padding:1.15rem clamp(1.1rem,4vw,2.5rem);
   border-bottom:1px solid var(--line);
 }
+.topnav nav{display:flex; flex-wrap:wrap; align-items:baseline; gap:.6rem 1.6rem}
 .wordmark{font-size:1.5rem; text-transform:uppercase; text-decoration:none; color:var(--cream); text-shadow:0 0 14px rgba(242,167,27,.45)}
 .wordmark:hover{color:var(--amber)}
 .navlinks{display:flex; flex-wrap:wrap; gap:.4rem 1.25rem; margin-left:auto; font-family:inherit}
