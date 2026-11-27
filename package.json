@@ -1,0 +1,9 @@
+{
+  "name": "main-street-food-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Main Street Food — late-night street food (tacos, wings, hot dogs, boiled peanuts), 5743 Main St, New Port Richey FL. Template v2 (2026-11-26, t_b9a005c2).",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

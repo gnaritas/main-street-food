@@ -1,0 +1,141 @@
+/* Main Street Food — late-night street food, New Port Richey FL. Hand-rolled sheet, 2026-11-26 (t_b9a005c2). No framework, no third-party anything. */
+:root{
+  --bg:#16120e; --panel:#201913; --panel2:#2a2118;
+  --cream:#f3ecdd; --muted:#b4a88f; --faint:#8a7f6b;
+  --amber:#f2a71b; --amberdim:#c88a17; --red:#d9482a; --line:rgba(243,236,221,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--cream);
+  font:17px/1.65 Georgia,'Iowan Old Style','Times New Roman',serif;
+  -webkit-text-size-adjust:100%;
+}
+h1,h2,h3,.wordmark,.tag,.eyebrow,.btn,.big,.navcta{
+  font-family:Impact,Haettenschweiler,'Franklin Gothic Bold','Arial Narrow',sans-serif;
+  font-weight:400; letter-spacing:.03em;
+}
+h1{font-size:clamp(2.5rem,8.5vw,4.6rem); line-height:1.02; margin:.1em 0 .35em; text-transform:uppercase}
+h2{font-size:clamp(1.35rem,4vw,1.9rem); line-height:1.1; margin:0 0 .6em; text-transform:uppercase; color:var(--cream)}
+p{margin:0 0 1em; overflow-wrap:break-word}
+a{color:var(--amber)}
+a:hover{color:#ffc44e}
+main{max-width:1080px; margin:0 auto; padding:0 clamp(1.1rem,4vw,2.5rem)}
+section{margin-bottom:clamp(2.6rem,6vw,4.2rem)}
+strong{color:#fff}
+
+.skip{position:absolute; left:-9999px; top:0; background:var(--amber); color:#16120e; padding:.6rem 1rem; z-index:9}
+.skip:focus{left:1rem; top:1rem}
+
+.topnav{
+  display:flex; flex-wrap:wrap; align-items:baseline; gap:.6rem 1.6rem;
+  max-width:1080px; margin:0 auto; padding:1.15rem clamp(1.1rem,4vw,2.5rem);
+  border-bottom:1px solid var(--line);
+}
+.wordmark{font-size:1.5rem; text-transform:uppercase; text-decoration:none; color:var(--cream); text-shadow:0 0 14px rgba(242,167,27,.45)}
+.wordmark:hover{color:var(--amber)}
+.navlinks{display:flex; flex-wrap:wrap; gap:.4rem 1.25rem; margin-left:auto; font-family:inherit}
+.navlinks a{font-size:.95rem; text-transform:uppercase; text-decoration:none; color:var(--muted); letter-spacing:.08em}
+.navlinks a:hover{color:var(--amber)}
+.navlinks .navcta{color:var(--amber); border:1px solid var(--amberdim); padding:.35rem .7rem; border-radius:3px}
+.navlinks .navcta:hover{background:var(--amber); color:#16120e}
+
+.hero{padding-top:clamp(2.4rem,7vw,4.6rem)}
+.eyebrow{color:var(--amber); text-transform:uppercase; letter-spacing:.18em; font-size:.95rem; margin-bottom:1rem}
+.hero h1{color:#fff; text-shadow:0 0 6px rgba(242,167,27,.5),0 0 26px rgba(242,167,27,.28),0 0 60px rgba(217,72,42,.18)}
+.tag{
+  font-size:clamp(1.15rem,3.6vw,1.7rem); text-transform:uppercase; color:var(--red);
+  text-shadow:0 0 16px rgba(217,72,42,.55); margin-bottom:1.1rem;
+}
+.lede{font-size:1.13rem; color:var(--cream); max-width:46em}
+.cta-row{display:flex; flex-wrap:wrap; gap:.8rem; align-items:center; margin:1.4rem 0 0}
+.btn{
+  display:inline-block; text-decoration:none; text-transform:uppercase; letter-spacing:.09em;
+  font-size:1.02rem; padding:.72rem 1.35rem; border-radius:3px; border:1px solid transparent;
+  white-space:nowrap;
+}
+.btn-a{background:var(--amber); color:#16120e; box-shadow:0 0 18px rgba(242,167,27,.35)}
+.btn-a:hover{background:#ffc44e; color:#16120e}
+.btn-b{border-color:var(--amberdim); color:var(--amber); background:transparent}
+.btn-b:hover{background:var(--amber); color:#16120e}
+button.btn{cursor:pointer; font-family:inherit}
+
+.strip{display:grid; grid-template-columns:1fr 1fr; gap:1.1rem}
+.hourscard,.addrblock{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:1.4rem 1.5rem}
+.hourscard{border-left:4px solid var(--amber)}
+.big{font-size:1.5rem; line-height:1.25; text-transform:none; color:#fff; margin-bottom:.5em}
+.small{font-size:.95rem; color:var(--muted)}
+.grid h2{margin-bottom:1.2rem}
+.items{display:grid; grid-template-columns:1fr 1fr; gap:1rem}
+.item{
+  display:block; background:var(--panel); border:1px solid var(--line); border-radius:6px;
+  padding:1rem 1.15rem; text-decoration:none; color:var(--cream);
+}
+.item:hover{border-color:var(--amberdim)}
+.item p{color:var(--muted); font-size:.92rem; margin:.45em 0 0}
+.iname,.iprice{display:inline-block}
+.iname{font-weight:700; font-family:Georgia,serif; font-size:1.05rem}
+.iprice{color:var(--amber); white-space:normal; text-align:right; margin-left:auto; flex:none}
+.iname{max-width:60%}
+.iname + .dots{flex:1; border-bottom:2px dotted rgba(243,236,221,.28); height:1em; display:inline-block; min-width:1.5rem}
+.item .iname,.item .iprice{display:inline}
+.item .dots{display:inline-block; width:2.5rem; border-bottom:2px dotted rgba(243,236,221,.28); vertical-align:.35em; margin:0 .4rem}
+.gridnote{color:var(--faint); font-size:.88rem; margin-top:1rem}
+
+blockquote{
+  margin:1.2rem 0; padding:.9rem 1.2rem; border-left:4px solid var(--red);
+  background:var(--panel); color:var(--cream); font-size:1.1rem; font-style:italic;
+}
+blockquote cite{display:block; margin-top:.5rem; color:var(--muted); font-size:.9rem; font-style:normal; text-transform:uppercase; letter-spacing:.08em}
+
+.flavors{list-style:none; padding:0; margin:0 0 1.2rem; display:flex; flex-wrap:wrap; gap:.55rem}
+.flavors li{
+  border:1px solid var(--amberdim); color:var(--amber); border-radius:999px;
+  padding:.3rem .85rem; font-size:.92rem; text-transform:uppercase; letter-spacing:.05em; font-family:inherit;
+}
+
+.detail{padding-top:clamp(1.8rem,5vw,3.2rem)}
+.detail p{max-width:46em}
+.dsub{display:block; color:var(--amber); font-size:.42em; letter-spacing:.14em; margin-top:.5em}
+
+.menuwrap{padding-top:clamp(1.8rem,5vw,3.2rem)}
+.menuintro{max-width:46em}
+.msec{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:1.3rem 1.4rem; margin-bottom:1.1rem}
+.msec h2{color:var(--amber)}
+.ticket{display:flex; align-items:baseline; gap:.6rem; margin:.35rem 0}
+.mi{flex:1 1 auto; min-width:0}
+.dots{flex:0 1 3rem; border-bottom:2px dotted rgba(243,236,221,.28); min-width:1.2rem; height:.9em}
+.mp{flex:none; color:var(--amber); white-space:nowrap}
+
+.contactwrap{padding-top:clamp(1.8rem,5vw,3.2rem)}
+.cgrid{display:grid; grid-template-columns:1fr 1fr; gap:1.2rem; align-items:start}
+.cmap iframe{width:100%; height:340px; border-radius:6px; background:var(--panel)}
+.cformwrap{background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:1.5rem; margin-top:1.2rem}
+.cform{display:grid; grid-template-columns:1fr 1fr; gap:.9rem; max-width:640px}
+.cform label{display:flex; flex-direction:column; gap:.35rem; font-size:.95rem; color:var(--muted); text-transform:uppercase; letter-spacing:.06em}
+.cform label:last-of-type{grid-column:1/-1}
+.cform input,.cform textarea{
+  font:16px Georgia,serif; background:var(--bg); color:var(--cream);
+  border:1px solid var(--line); border-radius:4px; padding:.65rem .8rem; width:100%;
+}
+.cform input:focus,.cform textarea:focus{outline:2px solid var(--amber); outline-offset:1px}
+.cform p:last-child{margin:0; grid-column:1/-1}
+
+.nf{padding-top:clamp(2.4rem,8vw,4.5rem)}
+
+footer{border-top:1px solid var(--line); margin-top:clamp(2rem,6vw,3.5rem)}
+.footline{max-width:1080px; margin:0 auto; padding:2rem clamp(1.1rem,4vw,2.5rem)}
+.fname{font-family:Impact,Haettenschweiler,'Arial Narrow',sans-serif; text-transform:uppercase; letter-spacing:.1em; font-size:1.2rem; color:var(--cream); margin-bottom:.15em}
+.ftag{color:var(--red); font-size:.9rem; text-transform:uppercase; letter-spacing:.12em; margin-bottom:1em}
+.fnap{color:var(--muted); font-size:.95rem}
+.fnap a{color:var(--muted); text-decoration:underline}
+.fnap a:hover{color:var(--amber)}
+.fsmall{color:var(--faint); font-size:.82rem; margin-top:1.1em}
+
+@media (max-width:720px){
+  .strip,.items,.cgrid{grid-template-columns:1fr}
+  .cform{grid-template-columns:1fr}
+  .cmap iframe{height:280px}
+  .navlinks{margin-left:0}
+  .mp{white-space:normal; text-align:right}
+}
